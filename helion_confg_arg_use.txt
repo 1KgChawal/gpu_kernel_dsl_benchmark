@@ -1,0 +1,14 @@
+block_sizes=[2, 2048] --> elements evaluated per block
+indexing=['block_ptr', 'pointer', 'block_ptr'] --> 'pointer' : simple pointer; 'block_ptr': triton's alligned and vectorized pointer
+l2_groupings=[1] --> group division for l2 cash hit
+load_eviction_policies=['last', 'first'] --> last : keep data in l2 as long as possible; first : likely one time use
+loop_orders=[[0, 1]] --> iteration order of loop, forst 0 then 1
+num_stages=2 --> 2 pipeline stace, one kernel computing while other is loading
+num_warps=32 -> 32 warp per block
+pid_type='flat' --> only use x dim
+range_flattens=[None, False, False] --> whether to linearize the loop or not
+range_multi_buffers=[None, True, True] --> to redice latancy and enable pipeline
+range_num_stages=[] --> pipelining the loop(N/A)
+range_unroll_factors=[0, 1, 1] --> x step per dim of loop
+range_warp_specializes=[] --> on modern dsl, partition warps into roles
+static_shapes=True --> All tensor dimensions are known at compile time and do not change

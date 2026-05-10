@@ -1,0 +1,15 @@
+# nsys-data
+*.sqlite
+*.nsys-rep
+
+#cache
+.cache/
+
+#editor
+.vscode/
+
+#graph
+*.gr
+
+#pycache
+*.pyc

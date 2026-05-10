@@ -1,0 +1,36 @@
+Binary: Gaussian_triton.py
+Input Size: 65536, Execution Time: 712.99 ms
+Input Size: 147456, Execution Time: 689.21 ms
+Input Size: 262144, Execution Time: 696.85 ms
+Input Size: 589824, Execution Time: 715.24 ms
+Input Size: 1048576, Execution Time: 687.03 ms
+Input Size: 2359296, Execution Time: 691.87 ms
+Input Size: 4194304, Execution Time: 682.87 ms
+
+Binary: Gaussian_gluon.py
+Input Size: 65536, Execution Time: 636.26 ms
+Input Size: 147456, Execution Time: 645.96 ms
+Input Size: 262144, Execution Time: 672.02 ms
+Input Size: 589824, Execution Time: 661.21 ms
+Input Size: 1048576, Execution Time: 667.18 ms
+Input Size: 2359296, Execution Time: 673.21 ms
+Input Size: 4194304, Execution Time: 684.92 ms
+
+Binary: Gaussian_cutile.py
+Input Size: 65536, Execution Time: 112.95 ms
+Input Size: 147456, Execution Time: 109.32 ms
+Input Size: 262144, Execution Time: 117.02 ms
+Input Size: 589824, Execution Time: 117.90 ms
+Input Size: 1048576, Execution Time: 120.84 ms
+Input Size: 2359296, Execution Time: 123.48 ms
+Input Size: 4194304, Execution Time: 127.84 ms
+
+Binary: Gaussian_helion.py
+Input Size: 65536, Execution Time: 1295.13 ms
+Input Size: 147456, Execution Time: 1310.24 ms
+Input Size: 262144, Execution Time: 1300.43 ms
+Input Size: 589824, Execution Time: 1311.10 ms
+Input Size: 1048576, Execution Time: 1308.41 ms
+Input Size: 2359296, Execution Time: 1321.04 ms
+Input Size: 4194304, Execution Time: 1331.11 ms
+

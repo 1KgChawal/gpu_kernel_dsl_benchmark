@@ -1,0 +1,60 @@
+Binary: Gaussian_helion.py
+Input Size: 65536, Compute Time: 572.16 mu s, Memory Time: 47.07 mu s
+Input Size: 147456, Compute Time: 786.91 mu s, Memory Time: 106.02 mu s
+Input Size: 262144, Compute Time: 1061.56 mu s, Memory Time: 187.10 mu s
+Input Size: 589824, Compute Time: 1590.04 mu s, Memory Time: 858.75 mu s
+Input Size: 1048576, Compute Time: 2136.69 mu s, Memory Time: 1712.98 mu s
+Input Size: 1638400, Compute Time: 2616.82 mu s, Memory Time: 3248.66 mu s
+Input Size: 2359296, Compute Time: 3241.65 mu s, Memory Time: 4642.34 mu s
+Input Size: 2910436, Compute Time: 3462.41 mu s, Memory Time: 6285.09 mu s
+Input Size: 3526884, Compute Time: 3952.11 mu s, Memory Time: 7567.25 mu s
+Input Size: 4194304, Compute Time: 1865.91 mu s, Memory Time: 9257.58 mu s
+
+Binary: Gaussian_triton_helion_config.py
+Input Size: 65536, Compute Time: 227.87 mu s, Memory Time: 47.78 mu s
+Input Size: 147456, Compute Time: 308.41 mu s, Memory Time: 105.50 mu s
+Input Size: 262144, Compute Time: 424.73 mu s, Memory Time: 184.99 mu s
+Input Size: 589824, Compute Time: 623.23 mu s, Memory Time: 855.55 mu s
+Input Size: 1048576, Compute Time: 861.66 mu s, Memory Time: 1733.75 mu s
+Input Size: 1638400, Compute Time: 1030.65 mu s, Memory Time: 3271.12 mu s
+Input Size: 2359296, Compute Time: 1273.79 mu s, Memory Time: 4700.84 mu s
+Input Size: 2910436, Compute Time: 1760.52 mu s, Memory Time: 6378.61 mu s
+Input Size: 3526884, Compute Time: 1935.14 mu s, Memory Time: 7304.88 mu s
+Input Size: 4194304, Compute Time: 1822.85 mu s, Memory Time: 8759.15 mu s
+
+Binary: Gaussian_gluon_helion_config.py
+Input Size: 65536, Compute Time: 728.45 mu s, Memory Time: 48.70 mu s
+Input Size: 147456, Compute Time: 315.58 mu s, Memory Time: 105.86 mu s
+Input Size: 262144, Compute Time: 1501.63 mu s, Memory Time: 184.10 mu s
+Input Size: 589824, Compute Time: 638.72 mu s, Memory Time: 917.57 mu s
+Input Size: 1048576, Compute Time: 2798.08 mu s, Memory Time: 1625.92 mu s
+Input Size: 1638400, Compute Time: 1058.11 mu s, Memory Time: 3349.67 mu s
+Input Size: 2359296, Compute Time: 1318.98 mu s, Memory Time: 4728.65 mu s
+Input Size: 2910436, Compute Time: 1510.91 mu s, Memory Time: 6206.60 mu s
+Input Size: 3526884, Compute Time: 1700.67 mu s, Memory Time: 7726.69 mu s
+Input Size: 4194304, Compute Time: 6408.97 mu s, Memory Time: 8952.42 mu s
+
+Binary: Gaussian_triton_helion_dump.py
+Input Size: 65536, Compute Time: 574.75 mu s, Memory Time: 46.27 mu s
+Input Size: 147456, Compute Time: 789.57 mu s, Memory Time: 105.57 mu s
+Input Size: 262144, Compute Time: 1069.57 mu s, Memory Time: 180.64 mu s
+Input Size: 589824, Compute Time: 1605.12 mu s, Memory Time: 1152.51 mu s
+Input Size: 1048576, Compute Time: 2161.47 mu s, Memory Time: 2296.77 mu s
+Input Size: 1638400, Compute Time: 2655.04 mu s, Memory Time: 5195.71 mu s
+Input Size: 2359296, Compute Time: 3295.17 mu s, Memory Time: 6973.82 mu s
+Input Size: 2910436, Compute Time: 3526.82 mu s, Memory Time: 10055.23 mu s
+Input Size: 3526884, Compute Time: 4027.97 mu s, Memory Time: 11803.80 mu s
+Input Size: 4194304, Compute Time: 1958.49 mu s, Memory Time: 13969.98 mu s
+
+Binary: Gaussian_cuda_helion_vectorized_nvrtc.cu
+Input Size: 65536, Compute Time: 217.12 mu s, Memory Time: 52.58 mu s
+Input Size: 147456, Compute Time: 306.34 mu s, Memory Time: 110.88 mu s
+Input Size: 262144, Compute Time: 403.52 mu s, Memory Time: 191.97 mu s
+Input Size: 589824, Compute Time: 610.91 mu s, Memory Time: 538.56 mu s
+Input Size: 1048576, Compute Time: 802.88 mu s, Memory Time: 1009.92 mu s
+Input Size: 1638400, Compute Time: 988.67 mu s, Memory Time: 1564.35 mu s
+Input Size: 2359296, Compute Time: 1207.62 mu s, Memory Time: 2281.22 mu s
+Input Size: 2910436, Compute Time: 1370.27 mu s, Memory Time: 2848.25 mu s
+Input Size: 3526884, Compute Time: 1567.84 mu s, Memory Time: 3396.64 mu s
+Input Size: 4194304, Compute Time: 1759.33 mu s, Memory Time: 4089.08 mu s
+

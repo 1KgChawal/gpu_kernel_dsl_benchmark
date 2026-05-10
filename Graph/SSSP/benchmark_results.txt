@@ -1,0 +1,28 @@
+SSSP_triton.py:
+Edges: 2712798, Execution Time: 2319.86 ms
+Edges: 6885658, Execution Time: 6049.72 ms
+Edges: 15248146, Execution Time: 11729.09 ms
+Edges: 34292496, Execution Time: 30235.77 ms
+Edges: 58333344, Execution Time: 63819.20 ms
+
+SSSP_warp.py:
+Edges: 2712798, Execution Time: 1531.49 ms
+Edges: 6885658, Execution Time: 5061.68 ms
+Edges: 15248146, Execution Time: 8279.54 ms
+Edges: 34292496, Execution Time: 23985.46 ms
+Edges: 58333344, Execution Time: 57048.45 ms
+
+SSSP_helion.py:
+Edges: 2712798, Execution Time: 2772.76 ms
+Edges: 6885658, Execution Time: 7537.97 ms
+Edges: 15248146, Execution Time: 13074.10 ms
+Edges: 34292496, Execution Time: 32698.04 ms
+Edges: 58333344, Execution Time: 68810.64 ms
+
+SSSP_gluon.py:
+Edges: 2712798, Execution Time: 2368.99 ms
+Edges: 6885658, Execution Time: 6288.33 ms
+Edges: 15248146, Execution Time: 11607.64 ms
+Edges: 34292496, Execution Time: 28200.90 ms
+Edges: 58333344, Execution Time: 63965.99 ms
+

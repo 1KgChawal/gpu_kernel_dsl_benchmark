@@ -1,0 +1,4 @@
+nvrtc for on the run compilation providing extra optimization
+	https://docs.nvidia.com/cuda/nvrtc/index.html
+Helion functionality explanation
+	https://www.youtube.com/watch?v=BW-Ht-5IxgM&t=536s
